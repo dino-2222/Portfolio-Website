@@ -25,6 +25,6 @@ export const navItems = [
   { label: "Projects", href: "#projects" },
   { label: "Systems", href: "#systems" },
   { label: "Experience", href: "#experience" },
-  //{ label: "GitHub", href: "#github" },
+  { label: "GitHub", href: "#github" },
   { label: "Contact", href: "#contact" },
 ];
