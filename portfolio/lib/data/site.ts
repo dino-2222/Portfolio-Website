@@ -13,7 +13,7 @@ export const siteConfig = {
   social: {
     github: "https://github.com/dino-2222", // placeholder
     linkedin: "https://www.linkedin.com/in/dinesh-kumar-4424973b4?utm_source=share_via&utm_content=profile&utm_medium=member_android", // placeholder
-    twitter: "https://x.com/your-username", // placeholder
+    twitter: "#", // placeholder
   },
   resumeUrl: "/resume/dinesh-gaur-resume.pdf", // placeholder — replace with real PDF
 };
