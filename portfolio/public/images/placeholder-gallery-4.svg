@@ -1,0 +1,16 @@
+<svg width="500" height="300" viewBox="0 0 500 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141B2D"/>
+      <stop offset="100%" stop-color="#0B0F19"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#4F9DFF" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="500" height="300" fill="url(#g)"/>
+  <rect width="500" height="300" fill="url(#grid)"/>
+  <rect x="1" y="1" width="498" height="298" fill="none" stroke="#4F9DFF" stroke-opacity="0.25" stroke-width="2"/>
+  <text x="50%" y="50%" font-family="Arial, sans-serif" font-size="28" fill="#94A3B8" text-anchor="middle" dominant-baseline="middle">Gallery Image 4</text>
+  <text x="50%" y="58%" font-family="Arial, sans-serif" font-size="14" fill="#4F9DFF" text-anchor="middle" dominant-baseline="middle">PLACEHOLDER — replace this image</text>
+</svg>
