@@ -74,6 +74,10 @@
         {
           "name": "GitHub",
           "level": 60
+        },
+        {
+          "name": "New Skill",
+          "level": 75
         }
       ]
     }
