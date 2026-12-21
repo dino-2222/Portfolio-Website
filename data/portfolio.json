@@ -1,0 +1,281 @@
+{
+  "site": {
+    "name": "Dinesh Gaur",
+    "role": "Game Developer",
+    "roles": [
+      "Unity Game Developer",
+      "UE Game Developer",
+      "C++ Programmer"
+    ],
+    "availabilityBadge": "Available for internships & full-time roles",
+    "tagline": "I build gameplay systems, combat mechanics, and immersive interactive experiences in Unity / Unreal Engine.",
+    "email": "dinesh22gaur@gmail.com",
+    "location": "Delhi, India",
+    "social": {
+      "github": "https://github.com/dino-2222",
+      "linkedin": "https://www.linkedin.com/in/dinesh-kumar-4424973b4?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "twitter": "",
+      "itchio": ""
+    },
+    "resumeUrl": "/uploads/1797811611465-dinesh-gaur---game-developer-resume.pdf"
+  },
+  "about": {
+    "profileImage": "/uploads/1797812083053-whatsapp-image-2026-12-21-at-5.43.56-am.jpeg",
+    "bio": "I'm a Game programmer focused on building gameplay systems that feel responsive, readable, and fun to extend. My background in Computer Science — with a specialization in Graphics & Game Technology — gave me a strong foundation in algorithms and architecture, which I now apply to combat systems, enemy AI, and the tools that let designers iterate quickly. I care about clean, maintainable code as much as I care about how a jump feels in the player's hands.",
+    "educationTitle": "B.Tech in Computer Science",
+    "educationSubtitle": "Graphics & Game Technology · IILM University",
+    "educationDescription": "Specialized coursework covering rendering fundamentals, game engine architecture, and applied algorithms — alongside independent Unity projects built outside the classroom.",
+    "careerTitle": "Career objective",
+    "careerDescription": "Crafting clean, reusable gameplay systems for games that feel great to play—building toward mastery in AI and combat design.",
+    "focusAreas": [
+      "Unity",
+      "Unreal Engine",
+      "Git - Github",
+      "Optimization"
+    ]
+  },
+  "skills": [
+    {
+      "id": "programming",
+      "title": "Programming",
+      "description": "Core language and computer-science foundations.",
+      "skills": [
+        {
+          "name": "C#",
+          "level": 60
+        },
+        {
+          "name": "C++",
+          "level": 55
+        },
+        {
+          "name": "Design Patterns",
+          "level": 30
+        }
+      ]
+    },
+    {
+      "id": "content-tools",
+      "title": "Software & Tools",
+      "description": "Supporting tools for content creation and prototyping.",
+      "skills": [
+        {
+          "name": "Unity",
+          "level": 75
+        },
+        {
+          "name": "Unreal Engine",
+          "level": 30
+        },
+        {
+          "name": "Git Desktop",
+          "level": 60
+        },
+        {
+          "name": "GitHub",
+          "level": 60
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "ai-enemy-system",
+      "title": "AI Enemy System",
+      "status": "shipped",
+      "category": "Unity · AI Toolkit",
+      "summary": "A reusable, data-driven enemy AI framework built around behavior trees and utility scoring.",
+      "description": "A modular enemy AI toolkit designed for reuse across projects. Combines a lightweight behavior-tree runtime with utility-based decision scoring so designers can author new enemy types without touching code.",
+      "image": "/images/placeholder-project-3.svg",
+      "gallery": [
+        "/images/placeholder-gallery-1.svg",
+        "/images/placeholder-gallery-2.svg"
+      ],
+      "tech": [
+        "Unity",
+        "C#",
+        "NavMesh",
+        "Behavior Trees",
+        "ScriptableObjects"
+      ],
+      "features": [
+        "Custom lightweight behavior-tree runtime",
+        "Utility-based scoring for context-aware decisions",
+        "Designer-facing ScriptableObject enemy configuration",
+        "NavMesh-driven patrol, chase, and flank behaviors"
+      ],
+      "github": "https://github.com/dino-2222",
+      "demo": "",
+      "video": "",
+      "published": false,
+      "featured": false,
+      "order": 1
+    },
+    {
+      "id": "endless-cube-runner",
+      "title": "Endless Cube Runner",
+      "status": "shipped",
+      "category": "Unity · Arcade",
+      "summary": "An endless runner built around procedural obstacle generation, object pooling, and tight input response.",
+      "description": "A performance-focused endless runner prototype exploring procedural level generation, difficulty scaling, and responsive controller/keyboard input. Built entirely solo to practice clean gameplay architecture using ScriptableObjects for tunable difficulty curves.",
+      "image": "/images/placeholder-project-1.svg",
+      "gallery": [],
+      "tech": [
+        "Unity",
+        "C#",
+        "Addressables",
+        "Object Pooling",
+        "Input System"
+      ],
+      "features": [
+        "Procedural obstacle & chunk generation with seeded randomness",
+        "Object pooling for zero-allocation runtime spawning",
+        "ScriptableObject-driven difficulty curve tuning",
+        "Responsive input buffering for jump/slide actions"
+      ],
+      "github": "https://github.com/dino-2222/END-LESS-RUNNER.git",
+      "demo": "",
+      "video": "",
+      "published": true,
+      "featured": true,
+      "order": 2
+    },
+    {
+      "id": "shadow-prince",
+      "title": "Shadow Prince",
+      "status": "in-development",
+      "category": "Unity · 2.5D Action",
+      "summary": "A 2.5D action-adventure title focused on shadow-based traversal mechanics and stylized combat.",
+      "description": "Currently in active development. Shadow Prince explores a light/shadow traversal mechanic layered on top of a responsive melee combat system, combining combo-based attacks with dash-cancels and a modular enemy AI framework.",
+      "image": "/images/placeholder-project-2.svg",
+      "gallery": [
+        "/images/placeholder-gallery-1.svg",
+        "/images/placeholder-gallery-2.svg"
+      ],
+      "tech": [
+        "Unity",
+        "C#",
+        "Animation Rigging",
+        "NavMesh",
+        "Cinemachine"
+      ],
+      "features": [
+        "Shadow-phasing traversal mechanic with custom shader-driven visuals",
+        "Combo-based melee combat with cancel windows",
+        "Modular enemy AI supporting patrol, chase, and attack states",
+        "Cinemachine-driven cinematic camera transitions"
+      ],
+      "github": "https://github.com/dino-2222",
+      "demo": "",
+      "video": "",
+      "published": false,
+      "featured": false,
+      "order": 3
+    }
+  ],
+  "systems": [
+    {
+      "id": "inventory-system",
+      "title": "Inventory System",
+      "tagline": "Slot-based inventory with stacking and drag-and-drop UI.",
+      "details": "A ScriptableObject-driven inventory framework supporting stackable items, weight limits, and a fully event-based UI layer that stays decoupled from gameplay logic.",
+      "bullets": [
+        "ScriptableObject item database",
+        "Stacking, weight limits, and sorting",
+        "Event-driven UI refresh (no polling)",
+        "Save/load compatible data layer"
+      ]
+    },
+    {
+      "id": "save-system",
+      "title": "Save System",
+      "tagline": "JSON-based save/load with versioned migrations.",
+      "details": "A robust save/load pipeline using JSON serialization with a versioning scheme so save files remain compatible across builds.",
+      "bullets": [
+        "JSON serialization pipeline",
+        "Versioned save migrations",
+        "Multiple save slots",
+        "Corruption-safe write pattern"
+      ]
+    },
+    {
+      "id": "combat-system",
+      "title": "Combat System",
+      "tagline": "Combo-driven melee combat with cancel windows.",
+      "details": "A responsive melee combat system with combo chains, cancel windows, hit-stop feedback, and animation-event-driven hit detection.",
+      "bullets": [
+        "Combo chains with cancel windows",
+        "Animation-event hit detection",
+        "Hit-stop & camera-shake feedback",
+        "Input buffering for responsiveness"
+      ]
+    },
+    {
+      "id": "enemy-ai",
+      "title": "Enemy AI",
+      "tagline": "State-machine-driven patrol, chase, and attack behaviors.",
+      "details": "A finite-state-machine-based enemy AI covering patrol, alert, chase, and attack behaviors with NavMesh-driven pathing.",
+      "bullets": [
+        "Finite state machine architecture",
+        "NavMesh-based pathing",
+        "Sight & hearing perception model",
+        "Designer-tunable aggression profiles"
+      ]
+    },
+    {
+      "id": "audio-manager",
+      "title": "Audio Manager",
+      "tagline": "Centralized SFX/music manager with mixer control.",
+      "details": "A centralized audio manager built on Unity's AudioMixer, handling SFX pooling, music crossfades, and runtime volume control.",
+      "bullets": [
+        "AudioMixer-driven volume groups",
+        "Pooled SFX playback",
+        "Music crossfading between states",
+        "Runtime-adjustable settings"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "btech-start",
+      "date": "AUG 2025 - AUG 2029",
+      "title": "B.Tech in Computer Science",
+      "subtitle": "Graphics & Game Technology · IILM University",
+      "description": "Began specialized coursework in graphics programming and game technology, building a foundation in data structures, algorithms, and C++.",
+      "type": "education"
+    },
+    {
+      "id": "unity-learning",
+      "date": "2025 SEC HALF",
+      "title": "Learning Journey: Unity & Gameplay Programming",
+      "subtitle": "Self-directed learning",
+      "description": "Deep dive into Unity's core systems — physics, animation, NavMesh, and the Input System — while building small gameplay prototypes to reinforce concepts.",
+      "type": "achievement"
+    },
+    {
+      "id": "ai-enemy-system-exp",
+      "date": "2025 SEC HALF",
+      "title": "Built: AI Enemy System",
+      "subtitle": "Collage Assignment Project - Unreal Engine",
+      "description": "Designed and shipped a reusable, data-driven enemy AI framework combining behavior trees with utility-based scoring.",
+      "type": "project"
+    },
+    {
+      "id": "endless-runner-exp",
+      "date": "2026 FIRST HALF",
+      "title": "Built: Endless Cube Runner",
+      "subtitle": "First Project - Unity",
+      "description": "Shipped a performance-focused endless runner exploring procedural generation and object pooling.",
+      "type": "project"
+    },
+    {
+      "id": "shadow-prince-exp",
+      "date": "AUG 2026 - JAN 2027",
+      "title": "Unity Game Developer Intern - ELYNDOR INTERACTIVE",
+      "subtitle": "Internship · 6 MONTH",
+      "description": "Lead Developer on 2.5D puzzle-adventure, story based, physics-driven mechanics platformer game.",
+      "type": "internship"
+    }
+  ],
+  "messages": []
+}
