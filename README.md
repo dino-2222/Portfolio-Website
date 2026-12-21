@@ -1,4 +1,4 @@
-# Dinesh Gaur — Game Developer Portfolio + Built-in Admin CMS
+# Dinesh Gaur — Game Developer Portfolio
 
 A recreation of the portfolio website with a full backend and built-in **Admin Panel** (`/admin`) so you can add/edit/delete projects, upload images/videos/résumé, update skills/systems/experience, and view contact form messages without touching code.
 
