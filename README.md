@@ -4,8 +4,6 @@ A modern, responsive portfolio for **Dinesh Gaur**, a game programmer focused on
 
 The site combines a polished public-facing portfolio with a built-in content management panel, making it possible to showcase projects and update portfolio data without editing source code.
 
-**Live portfolio:** https://dinesh-gaur.vercel.app
-
 ## Highlights
 
 - Responsive single-page portfolio built for desktop and mobile
